@@ -1,6 +1,6 @@
 # Day 4 & 5 Combined Guide: Network Security, CDN, Sockets & Production Debugging
 
-**For:** Backend developers with ~2 years experience preparing for ₹20+ LPA reviews.  
+**For:** Backend Engineers & SDEs mastering Core Infrastructure & Networking.  
 **Style:** Plain English, no textbook jargon, with visual diagrams for every concept.
 
 ---

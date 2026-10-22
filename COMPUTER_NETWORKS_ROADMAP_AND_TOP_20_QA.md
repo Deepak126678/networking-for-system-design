@@ -1,6 +1,6 @@
 # Computer Networks SDE Roadmap & Top 20 Architecture & Q&A Masterclass
 
-**Target Audience:** SDE-1 / SDE-2 candidates preparing for **₹20+ LPA roles** in India.  
+**Target Audience:** Software Engineers and Backend Developers mastering SDE-1 / SDE-2 backend and distributed systems.  
 **Philosophy:** No dry textbook definitions. Every concept is explained in plain conversational English with real-life analogies, visual flowcharts, and direct connections to **System Design and Backend Production Engineering**.
 
 ---
@@ -18,7 +18,7 @@ This maps directly to the official SDE curriculum:
 
 ---
 
-## 🎯 Part 2: Top 20 Most Asked Networking Questions (₹20+ LPA Review Q&A)
+## 🎯 Part 2: Top 20 Most Asked Networking & Systems Questions
 
 Jump directly to the [Top 20 Most Asked Questions](#top-20-most-asked-networking-questions).
 
